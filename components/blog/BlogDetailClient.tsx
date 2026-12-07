@@ -234,9 +234,6 @@ export default function BlogDetailClient({ initialId, data }: BlogDetailClientPr
                         />
                         {cat.name}
                       </span>
-                      <span className="text-xs text-gray-400 font-semibold">
-                        ({cat.count})
-                      </span>
                     </button>
                   </li>
                 );

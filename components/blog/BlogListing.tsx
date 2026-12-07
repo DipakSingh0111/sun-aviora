@@ -21,8 +21,8 @@ export default function BlogListing({ data }: SectionProps.BlogNews) {
   const posts = blogData.page?.list || blogData.list;
 
   return (
-    <section className="py-14 md:py-20 px-6 sm:px-10 lg:px-16 bg-white font-sans overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="pt-8 md:pt-10 pb-14 md:pb-20 bg-white font-sans overflow-hidden">
+      <div className="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
         <div className="text-center max-w-4xl mx-auto mb-12">
           <div className="flex items-center justify-center gap-3 mb-3">
             <span className="w-8 h-[2px] bg-[#16a34a]" />

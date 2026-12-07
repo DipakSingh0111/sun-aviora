@@ -28,8 +28,8 @@ export default function WhyChooseUs({ data }: SectionProps.WhyChooseUs) {
   if (!whyChooseUsData) return null;
 
   return (
-    <section className="py-10 md:py-10 px-6 sm:px-10 lg:px-16 bg-white font-sans overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="py-10 md:py-10 bg-white font-sans overflow-hidden">
+      <div className="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
@@ -80,7 +80,7 @@ export default function WhyChooseUs({ data }: SectionProps.WhyChooseUs) {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.7 }}
-            className="lg:col-span-6 flex flex-col items-start mt-4 lg:mt-0"
+            className="lg:col-span-6 flex flex-col items-center lg:items-start text-center lg:text-left mt-4 lg:mt-0"
           >
             <div className="flex items-center gap-3 mb-3">
               <span className="w-8 h-[2px] bg-[#16a34a]" />
@@ -90,9 +90,9 @@ export default function WhyChooseUs({ data }: SectionProps.WhyChooseUs) {
               <span className="w-8 h-[2px] bg-[#16a34a]" />
             </div>
 
-            <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#0f172a] leading-[1.2] tracking-tight">
+            <h2 className="text-2xl sm:text-4xl lg:text-[44px] font-bold text-[#0f172a] leading-[1.2] tracking-tight">
               {whyChooseUsData.heading.main}
-              <span className="text-[#16a34a] block sm:inline">
+              <span className="text-[#16a34a] inline">
                 {whyChooseUsData.heading.highlight}
               </span>
             </h2>
@@ -101,7 +101,7 @@ export default function WhyChooseUs({ data }: SectionProps.WhyChooseUs) {
               {whyChooseUsData.description}
             </p>
 
-            <div className="mt-8 space-y-6 w-full">
+            <div className="mt-8 space-y-6 w-full text-left">
               {whyChooseUsData.list.map((feature, idx) => (
                 <motion.div
                   key={feature.id}

@@ -19,8 +19,8 @@ export default function FaqSection({ data }: SectionProps.Faq) {
   };
 
   return (
-    <section className="py-16 md:py-24 px-6 sm:px-10 lg:px-16 bg-white font-sans overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="py-16 md:py-24 bg-white font-sans overflow-hidden">
+      <div className="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           <motion.div
             initial={{ opacity: 0, x: -40 }}
@@ -29,14 +29,14 @@ export default function FaqSection({ data }: SectionProps.Faq) {
             transition={{ duration: 0.7 }}
             className="lg:col-span-5 relative w-full flex justify-center lg:justify-start"
           >
-            <div className="relative w-full max-w-[480px]">
-              <div className="relative z-10 w-full min-h-[580px] sm:min-h-[640px] rounded-[36px] overflow-hidden border border-gray-100 shadow-[0_12px_40px_rgb(0,0,0,0.08)] flex flex-col justify-between bg-[#f8fafc]">
+            <div className="relative w-full max-w-[520px]">
+              <div className="relative z-10 w-full min-h-[620px] sm:min-h-[700px] rounded-[36px] overflow-hidden border border-gray-100 shadow-[0_12px_40px_rgb(0,0,0,0.08)] flex flex-col justify-between bg-[#f8fafc]">
                 <Image
                   src={leftCard.image}
                   alt="Solar Engineers in Field"
                   fill
                   className="object-cover object-bottom transition-transform duration-700 hover:scale-105"
-                  sizes="(max-width: 1024px) 100vw, 480px"
+                  sizes="(max-width: 1024px) 100vw, 520px"
                   priority
                 />
 
@@ -65,7 +65,7 @@ export default function FaqSection({ data }: SectionProps.Faq) {
                   <div className="mt-4 w-9 h-[3.5px] bg-[#f59e0b] rounded-full" />
                 </div>
 
-                <div className="relative z-10 h-72 sm:h-80 pointer-events-none" />
+                <div className="relative z-10 h-80 sm:h-96 pointer-events-none" />
               </div>
             </div>
           </motion.div>

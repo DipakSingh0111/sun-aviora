@@ -32,8 +32,8 @@ export default function LatestProjects({ data }: SectionProps.Projects) {
   if (!projectsData) return null;
 
   return (
-    <section className="pt-10 md:pt-16 pb-4 md:pb-6 px-6 sm:px-10 lg:px-16 bg-white font-sans overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="pt-10 md:pt-16 pb-4 md:pb-6 bg-white font-sans overflow-hidden">
+      <div className="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

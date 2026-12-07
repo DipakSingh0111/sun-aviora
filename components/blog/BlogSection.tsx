@@ -55,8 +55,8 @@ export default function BlogSection({
   };
 
   return (
-    <section className="pt-4 md:pt-6 pb-14 md:pb-20 px-6 sm:px-10 lg:px-16 bg-white font-sans overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="pt-4 md:pt-6 pb-14 md:pb-20 bg-white font-sans overflow-hidden">
+      <div className="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

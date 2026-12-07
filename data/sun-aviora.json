@@ -101,7 +101,7 @@
           "variants": {
             "SunAvioraHeader1": {
               "topBar": {
-                "visible": true,
+                "visible": false,
                 "backgroundColor": "#0c4e4b"
               },
               "logo": {

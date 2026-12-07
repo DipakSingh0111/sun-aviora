@@ -38,7 +38,7 @@ export default function AboutSection({
   const headingHighlight = (aboutData as any).heading?.highlight || "";
 
   return (
-    <section className="w-full pt-12 md:pt-16 pb-12 md:pb-16 bg-white overflow-hidden">
+    <section className="w-full pt-12 md:pt-16 pb-6 md:pb-16 bg-white overflow-hidden">
       <div className="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           <div className="lg:col-span-5 relative">

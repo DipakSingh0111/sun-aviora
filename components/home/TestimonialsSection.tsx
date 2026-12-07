@@ -50,8 +50,8 @@ export default function TestimonialsSection({
   };
 
   return (
-    <section className="pt-4 md:pt-6 pb-6 md:pb-8 px-6 sm:px-10 lg:px-16 bg-white font-sans overflow-hidden">
-      <div className="max-w-[1400px] mx-auto">
+    <section className="pt-4 md:pt-6 pb-6 md:pb-8 bg-white font-sans overflow-hidden">
+      <div className="max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16">
         <div className="flex flex-col lg:flex-row items-center lg:items-start gap-8 lg:gap-12">
           <div className="w-full lg:w-[380px] xl:w-[420px] shrink-0 flex justify-start">
             <div className="relative w-full max-w-[420px]">

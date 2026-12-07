@@ -30,7 +30,7 @@ export default function Breadcrumb({
         <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/50 to-black/35" />
       </div>
 
-      <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 lg:px-16 py-10 sm:py-12 md:py-14">
+      <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16 py-10 sm:py-12 md:py-14">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

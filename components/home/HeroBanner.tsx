@@ -19,7 +19,7 @@ export default function HeroBanner({ data }: SectionProps.HeroBanner) {
         <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-black/35 to-transparent" />
       </div>
 
-      <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 lg:px-16 py-10 sm:py-14 md:py-16">
+      <div className="relative z-10 w-full max-w-[1400px] mx-auto px-6 sm:px-10 lg:px-16 py-10 sm:py-14 md:py-16">
         <div className="max-w-2xl text-left">
           <motion.div
             initial={{ opacity: 0, y: -15 }}

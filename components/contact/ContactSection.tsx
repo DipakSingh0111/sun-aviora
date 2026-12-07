@@ -167,11 +167,11 @@ export default function ContactSection({ data }: SectionProps.ContactPage) {
               </div>
             </div>
 
-            <div className="relative z-10 pt-8 mt-6 border-t border-white/10 flex items-center gap-3.5">
-              <span className="text-sm font-semibold text-gray-200">
+            <div className="relative z-10 pt-8 mt-6 border-t border-white/10 flex flex-wrap items-center gap-3.5">
+              <span className="text-sm font-semibold text-gray-200 whitespace-nowrap shrink-0">
                 Follow Us —
               </span>
-              <div className="flex items-center gap-2.5">
+              <div className="flex items-center gap-2.5 shrink-0">
                 {infoCard.socials.map((s) => (
                   <a
                     key={s.platform || s.name}
@@ -179,7 +179,7 @@ export default function ContactSection({ data }: SectionProps.ContactPage) {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={s.platform || s.name}
-                    className="w-10 h-10 rounded-full bg-white/10 hover:bg-[#16a34a] hover:scale-110 flex items-center justify-center text-white transition-all duration-200 shadow-sm"
+                    className="w-10 h-10 shrink-0 rounded-full bg-white/10 hover:bg-[#16a34a] hover:scale-110 flex items-center justify-center text-white transition-all duration-200 shadow-sm"
                   >
                     {getSocialIcon(s.platform || s.icon)}
                   </a>
